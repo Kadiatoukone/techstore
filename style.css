@@ -25,5 +25,19 @@ header {
     justify-content: space-between;
     align-items: center;
 }
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+.hero {
+    color: black;
+    padding: 2rem;
+    text-align: center;
+}
+header a{
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
 
 /* Styles à personnaliser par chaque étudiant */
